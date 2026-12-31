@@ -1,0 +1,38 @@
+# Python cache
+
+__pycache__/
+
+*.py[cod]
+
+
+# Virtual environments
+
+venv/
+.venv/
+
+
+
+# Database files
+
+*.db
+
+*.sqlite
+
+*.sqlite3
+
+
+# Environment variables and secrets
+
+.env
+
+.env.*
+
+
+# Local project data
+
+products.json
+
+
+# Editor files
+
+.vscode/
